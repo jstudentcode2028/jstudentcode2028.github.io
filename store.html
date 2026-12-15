@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing Interface - Store</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1>Testing Interface</h1>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html">About</a>
+    <a href="store.html" aria-current="page">Store</a>
+    <a href="donate.html">Donate</a>
+  </nav>
+</header>
+
+<section id="botbox" class="bot-box" aria-label="Bot" hidden>
+  <p class="bot-name">BOT</p>
+  <p id="dialogue" class="bot-text" aria-hidden="true"></p>
+  <p id="dialogue-plain" class="screen-reader-only" aria-live="polite"></p>
+</section>
+
+<main>
+  <h2 id="storetitle">Store</h2>
+  <p id="storeinfo">Click an item. The robot will hold it for you.</p>
+
+  <div id="items" class="items"></div>
+
+  <div id="zone" class="zone">
+    <div id="robot" class="robot">
+      <img id="pose-idle" src="images/robot-idle.webp" alt="The robot holding an open cardboard box">
+      <img id="pose-up" src="images/robot-up.webp" alt="The robot looking up" hidden>
+      <img id="pose-stare" src="images/robot-stare.webp" alt="The robot looking at you" hidden>
+      <img id="pose-squished" src="images/robot-squished.webp" alt="The robot, squished flat" hidden>
+      <img id="boxfront" class="box-front" src="images/robot-box-front.webp" alt="">
+    </div>
+  </div>
+</main>
+
+<script src="js/lines.js"></script>
+<script src="js/common.js"></script>
+<script src="js/store.js"></script>
+</body>
+</html>

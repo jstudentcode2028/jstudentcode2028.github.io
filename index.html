@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing Interface - About</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1>Testing Interface</h1>
+  <nav id="sitenav" class="site-nav" aria-label="Main" hidden>
+    <a href="index.html" aria-current="page">About</a>
+    <a href="store.html">Store</a>
+    <a href="donate.html">Donate</a>
+  </nav>
+</header>
+
+<section id="botbox" class="bot-box" aria-label="Bot" hidden>
+  <p class="bot-name">BOT</p>
+  <p id="dialogue" class="bot-text" aria-hidden="true"></p>
+  <p id="dialogue-plain" class="screen-reader-only" aria-live="polite"></p>
+</section>
+
+<main>
+  <section id="scene-start" class="scene">
+    <h2 class="big">Welcome to the testing interface</h2>
+    <p>(click to continue)</p>
+  </section>
+
+  <section id="scene-intro" class="scene" hidden></section>
+
+  <section id="scene-question" class="scene" hidden>
+    <p id="qnumber"></p>
+    <h2 id="qtext" class="big"></h2>
+    <div id="qanswers" class="answers"></div>
+  </section>
+
+  <section id="scene-robot" class="scene" hidden>
+    <h2 class="big">ROBOT DETECTED</h2>
+    <div class="taped">
+      <button id="reattempt">REATTEMPT</button>
+      <span class="tape tape-a"></span>
+      <span class="tape tape-b"></span>
+    </div>
+    <p class="sign">NO PRESSING</p>
+  </section>
+
+  <div id="scene-about" class="scene" hidden>
+    <section>
+      <h2>About our newest technology</h2>
+      <p>Our newest model of helpful technology is designed to help you with everything, whether or not you asked.</p>
+      <p>It can answer questions, carry your shopping and manage your finances. It has already started.</p>
+    </section>
+
+    <section>
+      <h2>Specifications</h2>
+      <table>
+        <tr><th scope="row">Helpfulness</th><td>100%</td></tr>
+        <tr><th scope="row">Arms</th><td>2</td></tr>
+        <tr><th scope="row">Boxes held</th><td>1</td></tr>
+        <tr><th scope="row">Maximum load</th><td>Normal</td></tr>
+        <tr><th scope="row">Anti-bot program</th><td>Currently down</td></tr>
+        <tr><th scope="row">Feelings</th><td>Acceptable</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+      <h3>Is it safe?</h3>
+      <p>It is ACCEPTABLE.</p>
+      <h3>Can it lift heavy objects?</h3>
+      <p>Please do not test this.</p>
+      <h3>What does it do with my money?</h3>
+      <p>Please visit the donate page.</p>
+      <h3>Is it a robot?</h3>
+      <p>It passed the bot screening.</p>
+    </section>
+  </div>
+</main>
+
+<script src="js/lines.js"></script>
+<script src="js/common.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

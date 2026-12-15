@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing Interface - Donate</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1>Testing Interface</h1>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html">About</a>
+    <a href="store.html">Store</a>
+    <a href="donate.html" aria-current="page">Donate</a>
+  </nav>
+</header>
+
+<section id="botbox" class="bot-box" aria-label="Bot">
+  <p class="bot-name">BOT</p>
+  <p id="dialogue" class="bot-text" aria-hidden="true"></p>
+  <p id="dialogue-plain" class="screen-reader-only" aria-live="polite"></p>
+</section>
+
+<main class="split">
+  <section class="game-text">
+    <h2>Donate</h2>
+    <p id="flash" class="flash" hidden></p>
+    <p id="score"></p>
+  </section>
+
+  <div id="arena" class="arena" hidden>
+    <div id="ring" class="ring"></div>
+    <button id="donatebtn" class="donate-button">DONATE</button>
+    <svg id="mouse" class="mouse" width="22" height="34" viewBox="0 0 12 19" aria-hidden="true">
+      <path d="M0.5 0.5 L0.5 16 L4.3 12.3 L7 18.3 L9.4 17.2 L6.8 11.4 L11.5 11.4 Z" fill="white" stroke="black" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <section id="extract" class="extract" hidden>
+    <p>Extracting funds...</p>
+    <progress id="progress" value="0" max="100" aria-label="Funds extracted"></progress>
+    <p id="total"></p>
+  </section>
+</main>
+
+<script src="js/lines.js"></script>
+<script src="js/common.js"></script>
+<script src="js/donate.js"></script>
+</body>
+</html>
